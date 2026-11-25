@@ -158,10 +158,19 @@ export const projects = [
     name: 'SaReGaMaPic',
     badge: 'AI Vision · Full-stack PWA',
     description:
-      'Turns photos of handwritten sargam music sheets into faithful digital notation with Claude vision, then puts a human in the loop: a side-by-side correction editor, misread warnings, and transposition across all 12 keys. Google sign-in, per-user data isolation, recognition-accuracy metrics, and a CI/CD pipeline from Dev → UAT → Production.',
+      'Turns photos of handwritten sargam music sheets into faithful digital notation with Claude vision, then puts a human in the loop: a side-by-side correction editor, misread warnings, and transposition across all 12 keys, with instrument profiles for Alto Sax and bamboo flutes. Google sign-in, per-user data isolation, recognition-accuracy metrics, and a CI/CD pipeline from Dev → UAT → Production. Invite-only for now.',
     github: 'https://github.com/Thisara-DE/saregamaPIC',
     img: cover('ai-saregama.svg'),
     tech: ['Claude Vision', 'FastAPI', 'React + TypeScript', 'Docker', 'GitHub Actions'],
+  },
+  {
+    name: 'PriceGeenie',
+    badge: 'Browser Extension · Full-stack',
+    description:
+      'Privacy-respecting browser extension that shows a product’s price history and a deal verdict right on retail product pages — a replacement for Honey’s price history. Opt-in price tracking with daily re-checks, tracked products grouped by category, and a shared Express + Postgres backend. Firefox add-on published with automatic signed releases; CI/CD runs tests, Docker builds, and Development → Production promotion on Railway.',
+    live: 'https://pricegeenie.com',
+    img: cover('pricegeenie.svg'),
+    tech: ['TypeScript', 'WXT', 'Preact', 'Express + PostgreSQL', 'GitHub Actions'],
   },
   {
     name: 'JARVIS — AI Assistant Agent',

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340">
+  <defs>
+    <linearGradient id="bgp" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0f14"/>
+      <stop offset="1" stop-color="#1b1a3a"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="340" fill="url(#bgp)"/>
+  <rect x="60" y="60" width="300" height="200" rx="8" fill="#f8fafc" fill-opacity="0.92"/>
+  <rect x="80" y="82" width="90" height="90" rx="6" fill="#cbd5e1"/>
+  <rect x="185" y="86" width="150" height="12" rx="3" fill="#94a3b8"/>
+  <rect x="185" y="108" width="110" height="12" rx="3" fill="#cbd5e1"/>
+  <text x="185" y="152" font-family="monospace" font-size="22" fill="#0f172a">$89.99</text>
+  <rect x="80" y="190" width="120" height="30" rx="6" fill="#f59e0b"/>
+  <rect x="360" y="60" width="180" height="200" rx="8" fill="#1e1b3a" stroke="#818cf8" stroke-opacity="0.7"/>
+  <text x="378" y="90" font-family="monospace" font-size="14" fill="#c7d2fe">Price history</text>
+  <path d="M378 200 L408 170 L436 182 L464 140 L492 150 L520 205" stroke="#818cf8" stroke-width="3" fill="none"/>
+  <path d="M378 212 H522" stroke="#475569" stroke-width="1"/>
+  <circle cx="520" cy="205" r="5" fill="#34d399"/>
+  <text x="378" y="240" font-family="monospace" font-size="14" fill="#6ee7b7">Good deal ✓</text>
+  <text x="300" y="300" text-anchor="middle" font-family="monospace" font-size="16" fill="#94a3b8">product page → price history → deal verdict</text>
+</svg>
