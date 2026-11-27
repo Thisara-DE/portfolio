@@ -173,6 +173,14 @@ export const projects = [
     tech: ['TypeScript', 'WXT', 'Preact', 'Express + PostgreSQL', 'GitHub Actions'],
   },
   {
+    name: 'Identity Steward',
+    badge: 'Privacy · Full-stack · In development',
+    description:
+      'Personal-data removal assistant for adults: discovers where your information is exposed on data-broker and people-search sites, scores whether each record is really you, and sends removal requests with an evidence trail, follow-ups, and reappearance monitoring. Consent-first: uncertain matches go to human review and exposed data stays masked until revealed. Version one is built with a 500+ test suite as a local-first Docker app; live setup in progress, not public yet.',
+    img: cover('identity-steward.svg'),
+    tech: ['Python', 'FastAPI', 'React + TypeScript', 'PostgreSQL', 'Docker Compose'],
+  },
+  {
     name: 'JARVIS — AI Assistant Agent',
     badge: 'Agentic AI · n8n',
     description:
