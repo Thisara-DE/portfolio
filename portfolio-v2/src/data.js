@@ -158,7 +158,7 @@ export const projects = [
     name: 'SaReGaMaPic',
     badge: 'AI Vision · Full-stack PWA',
     description:
-      'Turns photos of handwritten sargam music sheets into faithful digital notation with Claude vision, then puts a human in the loop: a side-by-side correction editor, misread warnings, and transposition across all 12 keys, with instrument profiles for Alto Sax and bamboo flutes. Google sign-in, per-user data isolation, recognition-accuracy metrics, and a CI/CD pipeline from Dev → UAT → Production. Invite-only for now.',
+      'Turns photos of handwritten sargam music sheets into faithful digital notation with Claude vision, then puts a human in the loop: a side-by-side correction editor, misread warnings, and transposition across all 12 keys, with instrument profiles for Alto Sax and bamboo flutes. Google sign-in, per-user data isolation, recognition-accuracy metrics, and a CI/CD pipeline. Invite-only for now.',
     github: 'https://github.com/Thisara-DE/saregamaPIC',
     img: cover('ai-saregama.svg'),
     tech: ['Claude Vision', 'FastAPI', 'React + TypeScript', 'Docker', 'GitHub Actions'],
@@ -169,6 +169,7 @@ export const projects = [
     description:
       'Privacy-respecting browser extension that shows a product’s price history and a deal verdict right on retail product pages — a replacement for Honey’s price history. Opt-in price tracking with daily re-checks, tracked products grouped by category, and a shared Express + Postgres backend. Firefox add-on published with automatic signed releases; CI/CD runs tests, Docker builds, and Development → Production promotion on Railway.',
     live: 'https://pricegeenie.com',
+    liveLabel: 'Visit PriceGeenie',
     img: cover('pricegeenie.svg'),
     tech: ['TypeScript', 'WXT', 'Preact', 'Express + PostgreSQL', 'GitHub Actions'],
   },
@@ -176,7 +177,7 @@ export const projects = [
     name: 'Identity Steward',
     badge: 'Privacy · Full-stack · In development',
     description:
-      'Personal-data removal assistant for adults: discovers where your information is exposed on data-broker and people-search sites, scores whether each record is really you, and sends removal requests with an evidence trail, follow-ups, and reappearance monitoring. Consent-first: uncertain matches go to human review and exposed data stays masked until revealed. Version one is built with a 500+ test suite as a local-first Docker app; live setup in progress, not public yet.',
+      'Personal-data removal assistant for adults: discovers where your information is exposed on data-broker and people-search sites, scores whether each record is really you, and sends removal requests with an evidence trail, follow-ups, and reappearance monitoring. Consent-first: uncertain matches go to human review and exposed data stays masked until revealed. Version one is built with a 500+ test suite as a local-first Docker app. Currently invite only.',
     img: cover('identity-steward.svg'),
     tech: ['Python', 'FastAPI', 'React + TypeScript', 'PostgreSQL', 'Docker Compose'],
   },

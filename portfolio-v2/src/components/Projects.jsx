@@ -35,7 +35,7 @@ export default function Projects() {
                     )}
                     {p.live && (
                       <a href={p.live} target="_blank" rel="noreferrer">
-                        Live Demo →
+                        {p.liveLabel || 'Live Demo'} →
                       </a>
                     )}
                   </div>
